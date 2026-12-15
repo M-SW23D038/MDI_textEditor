@@ -354,5 +354,50 @@ namespace MDI_textEditor
     MessageBoxButtons.OK,
     MessageBoxIcon.Information);
         }
+
+        private void tileHorizontalToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            this.LayoutMdi(MdiLayout.TileVertical);
+        }
+
+        private void cascadeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.LayoutMdi(MdiLayout.Cascade);
+        }
+
+        private void tileHorizontalToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.LayoutMdi(MdiLayout.TileHorizontal);
+        }
+
+        private void arrangeIconsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.LayoutMdi(MdiLayout.ArrangeIcons);
+        }
+
+        private void closeAllToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            foreach (Form child in this.MdiChildren)
+            {
+                child.Close();
+            }
+        }
+
+        private void aboutToolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show(
+    "MDI Text Editor\n" +
+    "Хувилбар: 1.0\n" +
+    "Он: 2026\n\n" +
+    "Олон баримттай текст засварлагч програм.\n" +
+    "Боломжууд: баримт нээх, хадгалах, хэвлэх, засварлах,\n" +
+    "өнгө болон фонт солих, цонх цэгцлэх.\n\n" +
+    "Хөгжүүлэгч: А.Одончимэг\n" +
+    "Оюутны код: M.SW23D038\n" +
+    "Технологи: C# Windows Forms (.NET)",
+    "Програмын тухай",
+    MessageBoxButtons.OK,
+    MessageBoxIcon.Information);
+        }
     }
 }
