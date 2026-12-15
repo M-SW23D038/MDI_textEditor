@@ -17,7 +17,7 @@ namespace MDI_textEditor
 
         private void Form1_Load(object sender, EventArgs e)
         {
-
+            this.IsMdiContainer = true;
         }
 
         private void newToolStripMenuItem1_Click(object sender, EventArgs e)
@@ -189,6 +189,48 @@ namespace MDI_textEditor
             {
                 Application.Exit();
             }
+        }
+
+        private RichTextBox GetActiveRichTextBox()
+        {
+            FormChild activeChild = this.ActiveMdiChild as FormChild;
+            if (activeChild == null) return null;
+            return activeChild.Controls.OfType<RichTextBox>().FirstOrDefault();
+        }
+
+        private void toolsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void undoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GetActiveRichTextBox()?.Undo();
+        }
+
+        private void redoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GetActiveRichTextBox()?.Redo();
+        }
+
+        private void cutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GetActiveRichTextBox()?.Cut();
+        }
+
+        private void copyToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GetActiveRichTextBox()?.Copy();
+        }
+
+        private void pasteToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GetActiveRichTextBox()?.Paste();
+        }
+
+        private void selectAllToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            GetActiveRichTextBox()?.SelectAll();
         }
     }
 }
