@@ -232,5 +232,65 @@ namespace MDI_textEditor
         {
             GetActiveRichTextBox()?.SelectAll();
         }
+
+        private void customizeToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            // COLOR
+            RichTextBox rtb = GetActiveRichTextBox();
+            if (rtb == null) return;
+
+            using (ColorDialog colorDialog = new ColorDialog())
+            {
+                if (colorDialog.ShowDialog() == DialogResult.OK)
+                    rtb.SelectionColor = colorDialog.Color;
+            }
+        }
+
+        private void optionsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            // FONT
+            RichTextBox rtb = GetActiveRichTextBox();
+            if (rtb == null) return;
+
+            using (FontDialog fontDialog = new FontDialog())
+            {
+                fontDialog.Font = rtb.SelectionFont ?? rtb.Font;
+                if (fontDialog.ShowDialog() == DialogResult.OK)
+                    rtb.SelectionFont = fontDialog.Font;
+            }
+        }
+
+        private void alignLeftToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+            RichTextBox rtb = GetActiveRichTextBox();
+            if (rtb != null) rtb.SelectionAlignment = HorizontalAlignment.Left;
+        }
+
+        private void alignCenterToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            RichTextBox rtb = GetActiveRichTextBox();
+            if (rtb != null) rtb.SelectionAlignment = HorizontalAlignment.Center;
+        }
+
+        private void alignRightToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            RichTextBox rtb = GetActiveRichTextBox();
+            if (rtb != null) rtb.SelectionAlignment = HorizontalAlignment.Right;
+        }
+
+        private void zoomInToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            RichTextBox rtb = GetActiveRichTextBox();
+            if (rtb != null && rtb.ZoomFactor < 4f)
+                rtb.ZoomFactor += 0.25f;
+        }
+
+        private void zoomOutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            RichTextBox rtb = GetActiveRichTextBox();
+            if (rtb != null && rtb.ZoomFactor > 0.5f)
+                rtb.ZoomFactor -= 0.25f;
+        }
     }
 }

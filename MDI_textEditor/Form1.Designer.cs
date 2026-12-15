@@ -177,7 +177,7 @@
             // 
             undoToolStripMenuItem.Name = "undoToolStripMenuItem";
             undoToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.Z;
-            undoToolStripMenuItem.Size = new Size(224, 26);
+            undoToolStripMenuItem.Size = new Size(179, 26);
             undoToolStripMenuItem.Text = "&Undo";
             undoToolStripMenuItem.Click += undoToolStripMenuItem_Click;
             // 
@@ -185,14 +185,14 @@
             // 
             redoToolStripMenuItem.Name = "redoToolStripMenuItem";
             redoToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.Y;
-            redoToolStripMenuItem.Size = new Size(224, 26);
+            redoToolStripMenuItem.Size = new Size(179, 26);
             redoToolStripMenuItem.Text = "&Redo";
             redoToolStripMenuItem.Click += redoToolStripMenuItem_Click;
             // 
             // toolStripSeparator3
             // 
             toolStripSeparator3.Name = "toolStripSeparator3";
-            toolStripSeparator3.Size = new Size(221, 6);
+            toolStripSeparator3.Size = new Size(176, 6);
             // 
             // cutToolStripMenuItem
             // 
@@ -200,7 +200,7 @@
             cutToolStripMenuItem.ImageTransparentColor = Color.Magenta;
             cutToolStripMenuItem.Name = "cutToolStripMenuItem";
             cutToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.X;
-            cutToolStripMenuItem.Size = new Size(224, 26);
+            cutToolStripMenuItem.Size = new Size(179, 26);
             cutToolStripMenuItem.Text = "Cu&t";
             cutToolStripMenuItem.Click += cutToolStripMenuItem_Click;
             // 
@@ -210,7 +210,7 @@
             copyToolStripMenuItem.ImageTransparentColor = Color.Magenta;
             copyToolStripMenuItem.Name = "copyToolStripMenuItem";
             copyToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.C;
-            copyToolStripMenuItem.Size = new Size(224, 26);
+            copyToolStripMenuItem.Size = new Size(179, 26);
             copyToolStripMenuItem.Text = "&Copy";
             copyToolStripMenuItem.Click += copyToolStripMenuItem_Click;
             // 
@@ -220,19 +220,19 @@
             pasteToolStripMenuItem.ImageTransparentColor = Color.Magenta;
             pasteToolStripMenuItem.Name = "pasteToolStripMenuItem";
             pasteToolStripMenuItem.ShortcutKeys = Keys.Control | Keys.V;
-            pasteToolStripMenuItem.Size = new Size(224, 26);
+            pasteToolStripMenuItem.Size = new Size(179, 26);
             pasteToolStripMenuItem.Text = "&Paste";
             pasteToolStripMenuItem.Click += pasteToolStripMenuItem_Click;
             // 
             // toolStripSeparator4
             // 
             toolStripSeparator4.Name = "toolStripSeparator4";
-            toolStripSeparator4.Size = new Size(221, 6);
+            toolStripSeparator4.Size = new Size(176, 6);
             // 
             // selectAllToolStripMenuItem
             // 
             selectAllToolStripMenuItem.Name = "selectAllToolStripMenuItem";
-            selectAllToolStripMenuItem.Size = new Size(224, 26);
+            selectAllToolStripMenuItem.Size = new Size(179, 26);
             selectAllToolStripMenuItem.Text = "Select &All";
             selectAllToolStripMenuItem.Click += selectAllToolStripMenuItem_Click;
             // 
@@ -247,44 +247,51 @@
             // customizeToolStripMenuItem
             // 
             customizeToolStripMenuItem.Name = "customizeToolStripMenuItem";
-            customizeToolStripMenuItem.Size = new Size(174, 26);
+            customizeToolStripMenuItem.Size = new Size(224, 26);
             customizeToolStripMenuItem.Text = "Color";
+            customizeToolStripMenuItem.Click += customizeToolStripMenuItem_Click;
             // 
             // optionsToolStripMenuItem
             // 
             optionsToolStripMenuItem.Name = "optionsToolStripMenuItem";
-            optionsToolStripMenuItem.Size = new Size(174, 26);
+            optionsToolStripMenuItem.Size = new Size(224, 26);
             optionsToolStripMenuItem.Text = "Font";
+            optionsToolStripMenuItem.Click += optionsToolStripMenuItem_Click;
             // 
             // alignLeftToolStripMenuItem
             // 
             alignLeftToolStripMenuItem.Name = "alignLeftToolStripMenuItem";
-            alignLeftToolStripMenuItem.Size = new Size(174, 26);
+            alignLeftToolStripMenuItem.Size = new Size(224, 26);
             alignLeftToolStripMenuItem.Text = "Align Left";
+            alignLeftToolStripMenuItem.Click += alignLeftToolStripMenuItem_Click;
             // 
             // alignCenterToolStripMenuItem
             // 
             alignCenterToolStripMenuItem.Name = "alignCenterToolStripMenuItem";
-            alignCenterToolStripMenuItem.Size = new Size(174, 26);
+            alignCenterToolStripMenuItem.Size = new Size(224, 26);
             alignCenterToolStripMenuItem.Text = "Align Center";
+            alignCenterToolStripMenuItem.Click += alignCenterToolStripMenuItem_Click;
             // 
             // alignRightToolStripMenuItem
             // 
             alignRightToolStripMenuItem.Name = "alignRightToolStripMenuItem";
-            alignRightToolStripMenuItem.Size = new Size(174, 26);
+            alignRightToolStripMenuItem.Size = new Size(224, 26);
             alignRightToolStripMenuItem.Text = "Align Right";
+            alignRightToolStripMenuItem.Click += alignRightToolStripMenuItem_Click;
             // 
             // zoomInToolStripMenuItem
             // 
             zoomInToolStripMenuItem.Name = "zoomInToolStripMenuItem";
-            zoomInToolStripMenuItem.Size = new Size(174, 26);
+            zoomInToolStripMenuItem.Size = new Size(224, 26);
             zoomInToolStripMenuItem.Text = "Zoom In";
+            zoomInToolStripMenuItem.Click += zoomInToolStripMenuItem_Click;
             // 
             // zoomOutToolStripMenuItem
             // 
             zoomOutToolStripMenuItem.Name = "zoomOutToolStripMenuItem";
-            zoomOutToolStripMenuItem.Size = new Size(174, 26);
+            zoomOutToolStripMenuItem.Size = new Size(224, 26);
             zoomOutToolStripMenuItem.Text = "Zoom Out";
+            zoomOutToolStripMenuItem.Click += zoomOutToolStripMenuItem_Click;
             // 
             // helpToolStripMenuItem
             // 
