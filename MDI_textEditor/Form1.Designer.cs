@@ -65,6 +65,7 @@
             toolStripSeparator5 = new ToolStripSeparator();
             aboutToolStripMenuItem = new ToolStripMenuItem();
             windowsToolStripMenuItem = new ToolStripMenuItem();
+            aboutToolStripMenuItem1 = new ToolStripMenuItem();
             printDocument1 = new System.Drawing.Printing.PrintDocument();
             printPreviewDialog1 = new PrintPreviewDialog();
             printDialog1 = new PrintDialog();
@@ -74,7 +75,7 @@
             // menuStrip1
             // 
             menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { fileToolStripMenuItem1, editToolStripMenuItem, toolsToolStripMenuItem, helpToolStripMenuItem, windowsToolStripMenuItem });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { fileToolStripMenuItem1, editToolStripMenuItem, toolsToolStripMenuItem, helpToolStripMenuItem, windowsToolStripMenuItem, aboutToolStripMenuItem1 });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(800, 28);
@@ -247,49 +248,49 @@
             // customizeToolStripMenuItem
             // 
             customizeToolStripMenuItem.Name = "customizeToolStripMenuItem";
-            customizeToolStripMenuItem.Size = new Size(224, 26);
+            customizeToolStripMenuItem.Size = new Size(174, 26);
             customizeToolStripMenuItem.Text = "Color";
             customizeToolStripMenuItem.Click += customizeToolStripMenuItem_Click;
             // 
             // optionsToolStripMenuItem
             // 
             optionsToolStripMenuItem.Name = "optionsToolStripMenuItem";
-            optionsToolStripMenuItem.Size = new Size(224, 26);
+            optionsToolStripMenuItem.Size = new Size(174, 26);
             optionsToolStripMenuItem.Text = "Font";
             optionsToolStripMenuItem.Click += optionsToolStripMenuItem_Click;
             // 
             // alignLeftToolStripMenuItem
             // 
             alignLeftToolStripMenuItem.Name = "alignLeftToolStripMenuItem";
-            alignLeftToolStripMenuItem.Size = new Size(224, 26);
+            alignLeftToolStripMenuItem.Size = new Size(174, 26);
             alignLeftToolStripMenuItem.Text = "Align Left";
             alignLeftToolStripMenuItem.Click += alignLeftToolStripMenuItem_Click;
             // 
             // alignCenterToolStripMenuItem
             // 
             alignCenterToolStripMenuItem.Name = "alignCenterToolStripMenuItem";
-            alignCenterToolStripMenuItem.Size = new Size(224, 26);
+            alignCenterToolStripMenuItem.Size = new Size(174, 26);
             alignCenterToolStripMenuItem.Text = "Align Center";
             alignCenterToolStripMenuItem.Click += alignCenterToolStripMenuItem_Click;
             // 
             // alignRightToolStripMenuItem
             // 
             alignRightToolStripMenuItem.Name = "alignRightToolStripMenuItem";
-            alignRightToolStripMenuItem.Size = new Size(224, 26);
+            alignRightToolStripMenuItem.Size = new Size(174, 26);
             alignRightToolStripMenuItem.Text = "Align Right";
             alignRightToolStripMenuItem.Click += alignRightToolStripMenuItem_Click;
             // 
             // zoomInToolStripMenuItem
             // 
             zoomInToolStripMenuItem.Name = "zoomInToolStripMenuItem";
-            zoomInToolStripMenuItem.Size = new Size(224, 26);
+            zoomInToolStripMenuItem.Size = new Size(174, 26);
             zoomInToolStripMenuItem.Text = "Zoom In";
             zoomInToolStripMenuItem.Click += zoomInToolStripMenuItem_Click;
             // 
             // zoomOutToolStripMenuItem
             // 
             zoomOutToolStripMenuItem.Name = "zoomOutToolStripMenuItem";
-            zoomOutToolStripMenuItem.Size = new Size(224, 26);
+            zoomOutToolStripMenuItem.Size = new Size(174, 26);
             zoomOutToolStripMenuItem.Text = "Zoom Out";
             zoomOutToolStripMenuItem.Click += zoomOutToolStripMenuItem_Click;
             // 
@@ -303,37 +304,47 @@
             // contentsToolStripMenuItem
             // 
             contentsToolStripMenuItem.Name = "contentsToolStripMenuItem";
-            contentsToolStripMenuItem.Size = new Size(150, 26);
+            contentsToolStripMenuItem.Size = new Size(224, 26);
             contentsToolStripMenuItem.Text = "&Contents";
+            contentsToolStripMenuItem.Click += contentsToolStripMenuItem_Click;
             // 
             // indexToolStripMenuItem
             // 
             indexToolStripMenuItem.Name = "indexToolStripMenuItem";
-            indexToolStripMenuItem.Size = new Size(150, 26);
+            indexToolStripMenuItem.Size = new Size(224, 26);
             indexToolStripMenuItem.Text = "&Index";
+            indexToolStripMenuItem.Click += indexToolStripMenuItem_Click;
             // 
             // searchToolStripMenuItem
             // 
             searchToolStripMenuItem.Name = "searchToolStripMenuItem";
-            searchToolStripMenuItem.Size = new Size(150, 26);
+            searchToolStripMenuItem.Size = new Size(224, 26);
             searchToolStripMenuItem.Text = "&Search";
+            searchToolStripMenuItem.Click += searchToolStripMenuItem_Click;
             // 
             // toolStripSeparator5
             // 
             toolStripSeparator5.Name = "toolStripSeparator5";
-            toolStripSeparator5.Size = new Size(147, 6);
+            toolStripSeparator5.Size = new Size(221, 6);
             // 
             // aboutToolStripMenuItem
             // 
             aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
-            aboutToolStripMenuItem.Size = new Size(150, 26);
+            aboutToolStripMenuItem.Size = new Size(224, 26);
             aboutToolStripMenuItem.Text = "&About...";
+            aboutToolStripMenuItem.Click += aboutToolStripMenuItem_Click;
             // 
             // windowsToolStripMenuItem
             // 
             windowsToolStripMenuItem.Name = "windowsToolStripMenuItem";
             windowsToolStripMenuItem.Size = new Size(84, 24);
             windowsToolStripMenuItem.Text = "Windows";
+            // 
+            // aboutToolStripMenuItem1
+            // 
+            aboutToolStripMenuItem1.Name = "aboutToolStripMenuItem1";
+            aboutToolStripMenuItem1.Size = new Size(64, 24);
+            aboutToolStripMenuItem1.Text = "About";
             // 
             // printDocument1
             // 
@@ -411,5 +422,6 @@
         private ToolStripMenuItem alignRightToolStripMenuItem;
         private ToolStripMenuItem zoomInToolStripMenuItem;
         private ToolStripMenuItem zoomOutToolStripMenuItem;
+        private ToolStripMenuItem aboutToolStripMenuItem1;
     }
 }

@@ -8,6 +8,7 @@ namespace MDI_textEditor
         public Form1()
         {
             InitializeComponent();
+
         }
 
         private void fileToolStripMenuItem_Click(object sender, EventArgs e)
@@ -291,6 +292,67 @@ namespace MDI_textEditor
             RichTextBox rtb = GetActiveRichTextBox();
             if (rtb != null && rtb.ZoomFactor > 0.5f)
                 rtb.ZoomFactor -= 0.25f;
+        }
+
+        private void contentsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show(
+                "АГУУЛГА\n\n" +
+                "1. File: New, Open, Save, Save As, Print, Print Preview, Exit\n" +
+                "2. Edit: Undo, Redo, Cut, Copy, Paste, Select All\n" +
+                "3. Tools: Color, Font, Align, Zoom In, Zoom Out\n" +
+                "4. Help: Contents, Index, Search, About",
+                "Агуулга",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
+        }
+
+        private void indexToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show(
+                "ТОВЧЛОЛЫН ЖАГСААЛТ\n\n" +
+                "Ctrl + N    Шинэ баримт\n" +
+                "Ctrl + O    Нээх\n" +
+                "Ctrl + S    Хадгалах\n" +
+                "Ctrl + P    Хэвлэх\n\n" +
+                "Ctrl + Z    Undo\n" +
+                "Ctrl + Y    Redo\n" +
+                "Ctrl + X    Cut\n" +
+                "Ctrl + C    Copy\n" +
+                "Ctrl + V    Paste\n" +
+                "Ctrl + A    Бүгдийг сонгох",
+                "Индекс",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
+        }
+
+        private void searchToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo
+                {
+                    FileName = "https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/richtextbox-control-overview",
+                    UseShellExecute = true
+                });
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Холбоос нээж чадсангүй: " + ex.Message, "Алдаа");
+            }
+        }
+
+        private void aboutToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show(
+    "MDI Text Editor\n" +
+    "Хувилбар: 1.0\n\n" +
+    "Олон баримттай текст засварлагч програм.\n" +
+    "Хөгжүүлэгч: А.Одончимэг M.SW23D038\n" +
+    "C# Windows Forms",
+    "Програмын тухай",
+    MessageBoxButtons.OK,
+    MessageBoxIcon.Information);
         }
     }
 }
